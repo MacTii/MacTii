@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Mateusz Kapka (MacTii)
+# 👋 Hi, I'm MacTii
 
 <img alt="Coding" width="380" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
 
@@ -10,7 +10,6 @@
 - ⚙️ Working with **RabbitMQ** for async messaging and **Hangfire** for background jobs
 - ✅ Writing unit/integration tests with **xUnit**, **Moq**, and **NSubstitute**
 - 🚀 CI/CD pipelines in **Azure DevOps**
-- 📫 Reach me at: <mactii41@gmail.com> · [LinkedIn](https://www.linkedin.com/in/kapka-it/)
 
 ---
 
